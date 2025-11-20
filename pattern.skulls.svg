@@ -1,0 +1,2173 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   sodipodi:docname="sympathy.card.svg"
+   inkscape:version="1.0rc1 (09960d6, 2020-04-09)"
+   version="1.1"
+   id="svg2"
+   viewBox="0 0 165.63344 198.63568"
+   height="56.059402mm"
+   width="46.745438mm">
+  <sodipodi:namedview
+     inkscape:document-rotation="0"
+     inkscape:snap-object-midpoints="true"
+     inkscape:guide-bbox="true"
+     showguides="true"
+     inkscape:window-maximized="1"
+     inkscape:window-y="1"
+     inkscape:window-x="0"
+     inkscape:window-height="855"
+     inkscape:window-width="1440"
+     inkscape:object-nodes="true"
+     inkscape:snap-global="false"
+     inkscape:snap-intersection-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:object-paths="true"
+     showgrid="false"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="px"
+     inkscape:cy="107.56844"
+     inkscape:cx="37.652258"
+     inkscape:zoom="1"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base" />
+  <defs
+     id="defs4">
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect16594"
+       is_visible="true"
+       offset_points="0,2.0000004 | 0.38346148,1.5698916 | 1,0.27165777"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect16590"
+       is_visible="true"
+       offset_points="0.0022030872,2.3396242 | 2.9455169,1.6095437 | 4,0.79170999"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0.0022030872,2.3396242 | 2.9455169,1.6095437 | 4,0.79170999"
+       is_visible="true"
+       id="path-effect16586"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 0.38346148,1.5698913 | 1,0.27165772"
+       is_visible="true"
+       id="path-effect16582"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect16558"
+       is_visible="true"
+       offset_points="0,2.0000004 | 0.49565578,1.6095344 | 1,0.79170999"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       is_visible="true"
+       id="path-effect16554"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect16545"
+       is_visible="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect16541"
+       is_visible="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       is_visible="true"
+       id="path-effect16537"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       is_visible="true"
+       id="path-effect16534"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0000004 | 0.49565578,1.6095344 | 1,0.79170999"
+       is_visible="true"
+       id="path-effect16504"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 3.5,2 | 7,2"
+       is_visible="true"
+       id="path-effect2009"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect2007"
+       is_visible="true"
+       offset_points="0,2 | 3.5,2 | 7,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 0.5,2 | 1,2"
+       is_visible="true"
+       id="path-effect2005"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.5853093 | 0.97766233,0.66383726"
+       is_visible="true"
+       id="path-effect1921"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect1917"
+       is_visible="true"
+       offset_points="0,1.5853093 | 0.97766233,0.66383726"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.4937393 | 0.96581699,0.57874209"
+       is_visible="true"
+       id="path-effect1913"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect1909"
+       is_visible="true"
+       offset_points="0,1.4937393 | 0.96581699,0.57874209"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect1905"
+       is_visible="true"
+       offset_points="0,1.4937393 | 0.96581699,0.57874209"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect1901"
+       is_visible="true"
+       offset_points="0,2 | 0.38346148,1.5698913 | 1,0.27165772"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.99910777,0.866158"
+       is_visible="true"
+       id="path-effect1899"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect1897"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.98332994,0.76738007"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0134223 | 0.97766233,0.84310661"
+       is_visible="true"
+       id="path-effect1895"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       effect="knot"
+       id="path-effect5129"
+       is_visible="true"
+       interruption_width="1"
+       prop_to_stroke_width="true"
+       add_stroke_width="true"
+       add_other_stroke_width="true"
+       switcher_size="15"
+       crossing_points_vector="" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       is_visible="true"
+       id="path-effect5775"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       is_visible="true"
+       id="path-effect5771"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5767"
+       is_visible="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       sort_points="true"
+       interpolator_type="CubicBezierFit"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="zerowidth" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       is_visible="true"
+       id="path-effect5763"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       is_visible="true"
+       id="path-effect5759"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5755"
+       is_visible="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       sort_points="true"
+       interpolator_type="CubicBezierFit"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="zerowidth" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5750"
+       is_visible="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       sort_points="true"
+       interpolator_type="CubicBezierFit"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="zerowidth" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       is_visible="true"
+       id="path-effect5746"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="50"
+       linejoin_type="bevel"
+       start_linecap_type="round"
+       interpolator_beta="0.20253165"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0.011436805,2.9661269 | 0.97331146,1.9495354 | 1.8421881,1.3247021"
+       is_visible="true"
+       id="path-effect5611"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5604"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.99233951,0.49420362"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="zerowidth"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0,1.5747312 | 0.64386821,1.5776601 | 1.8394882,1.1024619"
+       is_visible="true"
+       id="path-effect5047"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5521"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5517"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5513"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5509"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5505"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5441"
+       is_visible="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       is_visible="true"
+       id="path-effect5437"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       crossing_points_vector=""
+       switcher_size="15"
+       add_other_stroke_width="true"
+       add_stroke_width="true"
+       prop_to_stroke_width="true"
+       interruption_width="1"
+       is_visible="true"
+       id="path-effect5428"
+       effect="knot" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       crossing_points_vector=""
+       switcher_size="12.9"
+       add_other_stroke_width="true"
+       add_stroke_width="false"
+       prop_to_stroke_width="true"
+       interruption_width="2"
+       is_visible="true"
+       id="path-effect5380"
+       effect="knot" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       effect="knot"
+       id="path-effect5374"
+       is_visible="true"
+       interruption_width="2"
+       prop_to_stroke_width="true"
+       add_stroke_width="false"
+       add_other_stroke_width="true"
+       switcher_size="12.9"
+       crossing_points_vector="" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       effect="knot"
+       id="path-effect5347"
+       is_visible="false"
+       interruption_width="2"
+       prop_to_stroke_width="true"
+       add_stroke_width="false"
+       add_other_stroke_width="true"
+       switcher_size="12.9"
+       crossing_points_vector="703.95758 | 353.03893 | 0 | 0 | 0 | 1 | 1.3962843 | 1.7847766 | -1" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       effect="knot"
+       id="path-effect5343"
+       is_visible="true"
+       interruption_width="2"
+       prop_to_stroke_width="true"
+       add_stroke_width="false"
+       add_other_stroke_width="true"
+       switcher_size="12.9"
+       crossing_points_vector="691.73612 | 338.59688 | 0 | 0 | 0 | 1 | 1.6180339 | 4.3819665 | 1" />
+    <inkscape:path-effect
+       inverse_width="false"
+       both="false"
+       lpeversion="0"
+       crossing_points_vector=""
+       switcher_size="12.9"
+       add_other_stroke_width="true"
+       add_stroke_width="false"
+       prop_to_stroke_width="true"
+       interruption_width="2"
+       is_visible="true"
+       id="path-effect4727"
+       effect="knot" />
+    <inkscape:path-effect
+       lpeversion="0"
+       back_thickness="0.25"
+       front_thickness="1"
+       stroke_width_bottom="1"
+       stroke_width_top="1"
+       fat_output="true"
+       bottom_smth_variation="0;1"
+       top_smth_variation="0;1"
+       scale_tb="1"
+       scale_tf="1"
+       scale_bb="1"
+       scale_bf="1"
+       top_tgt_variation="0;1"
+       bottom_tgt_variation="0;1"
+       top_edge_variation="1.479496;1"
+       bottom_edge_variation="1.479496;1"
+       bender="688.76513,336.85058 , 5,0"
+       do_bend="true"
+       growth="0"
+       dist_rdm="75;1"
+       direction="688.76513,331.85058 , 3.8890825,0"
+       is_visible="true"
+       id="path-effect4719"
+       effect="rough_hatches" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       is_visible="true"
+       id="path-effect5290"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5286"
+       is_visible="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5282"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5278"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5274"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5270"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5266"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4966"
+       is_visible="true"
+       offset_points="0,1.574741 | 3.5,1.574741 | 7,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 3.5,1.574741 | 7,1.574741"
+       is_visible="true"
+       id="path-effect4962"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5319"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       is_visible="true"
+       id="path-effect5315"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5311"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5307"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       is_visible="true"
+       id="path-effect5291"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5283"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.38346148,1.2360861 | 1,0.21389527"
+       is_visible="true"
+       id="path-effect5279"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5261"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.62336897"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5257"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.99910777,0.866158"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.98332994,0.76738007"
+       is_visible="true"
+       id="path-effect5245"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4978"
+       is_visible="true"
+       offset_points="0,1.4670732 | 0.41395645,1.115647 | 1,0.042592489"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.35640175"
+       is_visible="true"
+       id="path-effect4974"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4819"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4811"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect7050"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.16766628"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.41475746"
+       is_visible="true"
+       id="path-effect7046"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4887"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4883"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.35640175"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4879"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.17704298"
+       is_visible="true"
+       id="path-effect4875"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4863"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4859"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4855"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4851"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4833"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4827"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.32356373"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.011219817"
+       is_visible="true"
+       id="path-effect4823"
+       effect="powerstroke" />
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker6587"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lstart">
+      <path
+         inkscape:connector-curvature="0"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:1pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path6589" />
+    </marker>
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       fuse_tolerance="0"
+       vertical_pattern="false"
+       prop_units="false"
+       tang_offset="0.1"
+       normal_offset="-0.1"
+       spacing="0.81"
+       scale_y_rel="false"
+       prop_scale="1"
+       copytype="repeated"
+       pattern="m -258.29158,478.19227 -0.33579,0.60353 0.33579,-0.0995 0.3358,0.0995 z m 0.3099,-1.14239 a 0.68025087,0.52596462 0 0 0 0.68025,0.52597 0.68025087,0.52596462 0 0 0 0.68026,-0.52597 0.68025087,0.52596462 0 0 0 -0.68026,-0.52596 0.68025087,0.52596462 0 0 0 -0.68025,0.52596 z m -0.56864,0 a 0.68025087,0.52596462 0 0 1 -0.68025,0.52597 0.68025087,0.52596462 0 0 1 -0.68025,-0.52597 0.68025087,0.52596462 0 0 1 0.68025,-0.52596 0.68025087,0.52596462 0 0 1 0.68025,0.52596 z m -0.97309,2.20686 v -0.76954 a 2.2717812,1.989413 0 0 1 -1.01368,-1.65625 2.2717812,1.989413 0 0 1 2.27149,-1.98828 2.2717812,1.989413 0 0 1 2.27148,1.98828 2.2717812,1.989413 0 0 1 -1.01367,1.65431 v 0.77148 z"
+       is_visible="false"
+       id="path-effect4831"
+       effect="skeletal" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="square"
+       miter_limit="2.9"
+       linejoin_type="miter"
+       start_linecap_type="square"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0,4 | 6.4860622,35020.352 | 6.4609192,6248620.6"
+       is_visible="false"
+       id="path-effect4829"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       fuse_tolerance="0"
+       vertical_pattern="false"
+       prop_units="true"
+       tang_offset="0.5"
+       normal_offset="0"
+       spacing="0.4"
+       scale_y_rel="false"
+       prop_scale="1"
+       copytype="repeated"
+       pattern="m 2.2455103,3.3496001 -0.33579,0.60353 0.33579,-0.0995 0.3358,0.0995 z m 0.3099,-1.14239 a 0.68025087,0.52596462 0 0 0 0.68025,0.52597 0.68025087,0.52596462 0 0 0 0.68026,-0.52597 0.68025087,0.52596462 0 0 0 -0.68026,-0.52596 0.68025087,0.52596462 0 0 0 -0.68025,0.52596 z m -0.56864,0 a 0.68025087,0.52596462 0 0 1 -0.68025,0.52597 0.68025087,0.52596462 0 0 1 -0.68024996,-0.52597 0.68025087,0.52596462 0 0 1 0.68024996,-0.52596 0.68025087,0.52596462 0 0 1 0.68025,0.52596 z m -0.97309,2.20686 v -0.76954 A 2.2717812,1.989413 0 0 1 3.3873567e-7,1.9882801 2.2717812,1.989413 0 0 1 2.2714903,9.3505941e-8 2.2717812,1.989413 0 0 1 4.5429703,1.9882801 a 2.2717812,1.989413 0 0 1 -1.01367,1.65431 v 0.77148 z"
+       is_visible="true"
+       id="path-effect4693"
+       effect="skeletal" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4691"
+       is_visible="false"
+       offset_points="0,3.149482 | 0.5,3.149482 | 1,3.149482"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="zerowidth"
+       linejoin_type="bevel"
+       miter_limit="4"
+       end_linecap_type="square" />
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       pattern-nodetypes="ccccccccccccccccc"
+       fuse_tolerance="0"
+       vertical_pattern="false"
+       prop_units="true"
+       tang_offset="0.5"
+       normal_offset="0"
+       spacing="0.2"
+       scale_y_rel="true"
+       prop_scale="1"
+       copytype="repeated"
+       pattern="m 30.663085,154.47265 c -0.30908,0.35325 -0.755235,0.55662 -1.22461,0.55762 -0.466135,-1.4e-4 -0.90999,-0.1995 -1.219725,-0.54785 0.30738,0.48454 0.510295,1.17074 0.585935,1.9248 -0.75941,-0.0757 -1.449975,-0.27939 -1.935545,-0.58984 0.35325,0.30908 0.556615,0.75524 0.55762,1.22461 -1.4e-4,0.46614 -0.199505,0.90999 -0.547855,1.21973 0.484545,-0.30738 1.17074,-0.50932 1.924805,-0.58496 -0.07582,0.75903 -0.27952,1.4492 -0.589845,1.93457 0.30908,-0.35325 0.755235,-0.55662 1.22461,-0.55762 0.466135,1.4e-4 0.909995,0.1995 1.21973,0.54785 -0.30738,-0.48454 -0.50932,-1.17074 -0.584965,-1.9248 0.759035,0.0758 1.449205,0.27952 1.93457,0.58984 -0.35325,-0.30908 -0.556615,-0.75523 -0.557615,-1.22461 1.4e-4,-0.46613 0.1995,-0.90999 0.54785,-1.21973 -0.484545,0.30738 -1.170735,0.5103 -1.924805,0.58594 0.07575,-0.75941 0.279395,-1.44998 0.589845,-1.93555 z"
+       is_visible="true"
+       id="path-effect4805"
+       effect="skeletal" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4803"
+       is_visible="false"
+       offset_points="0,3.149482 | 0.5,3.149482 | 1,3.149482"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="zerowidth"
+       linejoin_type="bevel"
+       miter_limit="4"
+       end_linecap_type="square" />
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       fuse_tolerance="0"
+       vertical_pattern="false"
+       prop_units="true"
+       tang_offset="0.5"
+       normal_offset="0"
+       spacing="0.4"
+       scale_y_rel="false"
+       prop_scale="1"
+       copytype="repeated"
+       pattern="m 2.2455103,1.7743409 -0.33579,0.60353 0.33579,-0.0995 0.3358,0.0995 z m 0.3099,-1.14238996 a 0.68025087,0.52596462 0 0 0 0.68025,0.52596996 0.68025087,0.52596462 0 0 0 0.68026,-0.52596996 0.68025087,0.52596462 0 0 0 -0.68026,-0.52596 0.68025087,0.52596462 0 0 0 -0.68025,0.52596 z m -0.56864,0 a 0.68025087,0.52596462 0 0 1 -0.68025,0.52596996 0.68025087,0.52596462 0 0 1 -0.68024996,-0.52596996 0.68025087,0.52596462 0 0 1 0.68024996,-0.52596 0.68025087,0.52596462 0 0 1 0.68025,0.52596 z m -0.97309,2.20685996 v -0.76954 A 2.2717812,1.989413 0 0 1 3.3873567e-7,0.41302094 2.2717812,1.989413 0 0 1 2.2714903,-1.5752591 a 2.2717812,1.989413 0 0 1 2.27148,1.98828004 2.2717812,1.989413 0 0 1 -1.01367,1.65430996 v 0.77148 z"
+       is_visible="false"
+       id="path-effect4810"
+       effect="skeletal" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4808"
+       is_visible="false"
+       offset_points="0,3.149482 | 0.5,3.149482 | 1,3.149482"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="zerowidth"
+       linejoin_type="bevel"
+       miter_limit="4"
+       end_linecap_type="square" />
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       fuse_tolerance="0"
+       vertical_pattern="false"
+       prop_units="false"
+       tang_offset="0.1"
+       normal_offset="-0.1"
+       spacing="0.81"
+       scale_y_rel="false"
+       prop_scale="1"
+       copytype="repeated"
+       pattern="m -264.58847,478.19227 -0.33579,0.60353 0.33579,-0.0995 0.3358,0.0995 z m 0.3099,-1.14239 a 0.68025087,0.52596462 0 0 0 0.68025,0.52597 0.68025087,0.52596462 0 0 0 0.68026,-0.52597 0.68025087,0.52596462 0 0 0 -0.68026,-0.52596 0.68025087,0.52596462 0 0 0 -0.68025,0.52596 z m -0.56864,0 a 0.68025087,0.52596462 0 0 1 -0.68025,0.52597 0.68025087,0.52596462 0 0 1 -0.68025,-0.52597 0.68025087,0.52596462 0 0 1 0.68025,-0.52596 0.68025087,0.52596462 0 0 1 0.68025,0.52596 z m -0.97309,2.20686 v -0.76954 a 2.2717812,1.989413 0 0 1 -1.01368,-1.65625 2.2717812,1.989413 0 0 1 2.27149,-1.98828 2.2717812,1.989413 0 0 1 2.27148,1.98828 2.2717812,1.989413 0 0 1 -1.01367,1.65431 v 0.77148 z"
+       is_visible="true"
+       id="path-effect4600"
+       effect="skeletal" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="square"
+       miter_limit="2.9"
+       linejoin_type="miter"
+       start_linecap_type="square"
+       interpolator_beta="0.2"
+       interpolator_type="CubicBezierFit"
+       sort_points="true"
+       offset_points="0,4 | 6.4860622,35020.352 | 6.4609192,6248620.6"
+       is_visible="false"
+       id="path-effect4598"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect15314"
+       is_visible="true"
+       offset_points="0,4 | 1.1037651,4 | 2,4"
+       sort_points="true"
+       interpolator_type="CubicBezierFit"
+       interpolator_beta="0.2"
+       start_linecap_type="square"
+       linejoin_type="miter"
+       miter_limit="2.9"
+       end_linecap_type="square" />
+    <inkscape:path-effect
+       hide_knot="false"
+       lpeversion="0"
+       effect="skeletal"
+       id="path-effect6773"
+       is_visible="true"
+       pattern="m 440,-340 h 1"
+       copytype="single_stretched"
+       prop_scale="1"
+       scale_y_rel="false"
+       spacing="0"
+       normal_offset="0"
+       tang_offset="0"
+       prop_units="false"
+       vertical_pattern="false"
+       fuse_tolerance="0" />
+    <clipPath
+       id="clipPath15758"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="cccccc"
+         inkscape:connector-curvature="0"
+         d="m -325.75002,398.0497 v 0 h 112.5 l 1e-5,69.63902 c -40.79,-2.28301 -76.73425,42.65843 -112.50001,38.01189 z"
+         style="display:inline;fill:#cccccc;fill-rule:evenodd;stroke:#2d2d2d;stroke-width:0.787371px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         id="path15760" />
+    </clipPath>
+    <clipPath
+       id="clipPath4505"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4507"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4509"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4511"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4521"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4523"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4525"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4527"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4529"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4531"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4533"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4535"
+         d="m -373.63591,428.23415 -5.41123,3.12596 10.79403,18.71116 a 6.7197242,6.7153052 89.99941 0 1 2.31592,-2.23947 6.7197242,6.7153052 89.99941 0 1 3.09299,-0.89048 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#2d2d2d;stroke-width:0.787371;stroke-linejoin:round;stroke-opacity:1" />
+    </clipPath>
+    <clipPath
+       id="clipPath4825"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csssssccssssssc"
+         inkscape:original-d="m -278.97264,428.89453 c 0.43193,1.82502 5.88853,23.08336 6.34065,24.62249 0.45211,1.53912 0.91927,2.95168 1.41137,4.27044 0.49209,1.31877 1.00912,2.54373 1.56098,3.70765 0.55186,1.16393 1.13856,2.26682 1.76997,3.34144 0.63142,1.07462 1.30756,2.12097 2.03832,3.17181 0.73076,1.05085 1.50382,2.1159 2.36604,3.19879 6.50333,8.58362 5.34907,8.82894 7.92143,1.62425 0.68679,-1.8593 1.40599,-3.69643 2.16321,-5.50754 0.75722,-1.81111 1.55246,-3.59621 2.39133,-5.35146 0.83888,-1.75524 1.72138,-3.48064 2.65311,-5.17235 0.93174,-1.6917 1.91271,-3.34972 2.94853,-4.97021 1.03582,-1.6205 2.12649,-3.20346 3.2776,-4.74507 1.15112,-1.54161 2.36269,-3.04185 3.64031,-4.49689 1.27763,-1.45505 15.21511,-14.97469 16.63047,-16.3355"
+         inkscape:path-effect="#path-effect4829;#path-effect4831"
+         inkscape:connector-curvature="0"
+         id="path4827"
+         d="m -278.97264,428.89453 c 0.43193,1.82502 5.88853,23.08336 6.34065,24.62249 0.45211,1.53912 0.91927,2.95168 1.41137,4.27044 0.49209,1.31877 1.00912,2.54373 1.56098,3.70765 0.55186,1.16393 1.13856,2.26682 1.76997,3.34144 0.63142,1.07462 1.30756,2.12097 2.03832,3.17181 0.73076,1.05085 1.50382,2.1159 2.36604,3.19879 6.50333,8.58362 5.34907,8.82894 7.92143,1.62425 0.68679,-1.8593 1.40599,-3.69643 2.16321,-5.50754 0.75722,-1.81111 1.55246,-3.59621 2.39133,-5.35146 0.83888,-1.75524 1.72138,-3.48064 2.65311,-5.17235 0.93174,-1.6917 1.91271,-3.34972 2.94853,-4.97021 1.03582,-1.6205 2.12649,-3.20346 3.2776,-4.74507 1.15112,-1.54161 2.36269,-3.04185 3.64031,-4.49689 1.27763,-1.45505 15.21511,-14.97469 16.63047,-16.3355"
+         style="opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.787371;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </clipPath>
+    <mask
+       id="mask4931"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 951.92177,470.50753 c 0,0 1.01098,2.69524 4.06401,3.81667 1.98598,0.72949 6.41011,1.91313 8.02477,0.6514 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         id="path4933"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask4945"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 956.43115,451.01031 c 0,0 1.01098,2.69524 4.06401,3.81667 1.98598,0.72949 6.41011,1.91313 8.02477,0.6514 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+         id="path4947"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4851-4"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4855-4"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4859-8"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4863-5"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.68849265,1.5751201 | 1,1.574741"
+       is_visible="true"
+       id="path-effect4833-5"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4879-7-6"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,1.574741"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.99233951,0.49420362"
+       is_visible="true"
+       id="path-effect4823-2"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4827-1"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.32356373"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.17704298"
+       is_visible="true"
+       id="path-effect4875-7"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4883-1"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.35640175"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <mask
+       id="mask5099"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5101"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 956.43115,451.01031 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5108"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 955.88052,450.01814 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="use5110"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask5385"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5387"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 955.88052,450.01814 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5393"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 956.43115,451.01031 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="use5395"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5282-8"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5278-1"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5274-7"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5270-1"
+       is_visible="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 2.5,2 | 5,2"
+       is_visible="true"
+       id="path-effect5266-2"
+       effect="powerstroke" />
+    <mask
+       id="mask5393-4"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5395-4"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 956.43115,451.01031 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5385-5"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 955.88052,450.01814 c 0,0 -0.75065,3.89683 2.30237,5.01827 0.55276,0.20304 1.50894,-0.9224 2.4998,-0.77375 2.56919,0.38545 5.93371,1.71083 7.28661,0.22355 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="use5387-2"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cssccc" />
+    </mask>
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       is_visible="true"
+       id="path-effect5290-5"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5286-2"
+       is_visible="true"
+       offset_points="0,2 | 1,2 | 2,2"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <mask
+       id="mask5393-2"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 956.43115,451.01031 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="use5395-0"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask5385-3"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5387-7"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 955.88052,450.01814 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask4948"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 951.92177,470.50753 c 0,0 1.01098,2.69524 4.06401,3.81667 1.98598,0.72949 6.41011,1.91313 8.02477,0.6514 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="use4950"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask4954"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 956.43115,451.01031 c 0,0 1.01098,2.69524 4.06401,3.81667 1.98598,0.72949 6.41011,1.91313 8.02477,0.6514 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="use4956"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 0.99233951,0.49420362"
+       is_visible="true"
+       id="path-effect4823-2-3"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4827-1-3"
+       is_visible="true"
+       offset_points="0,1.574741 | 0.5,1.574741 | 1,0.32356373"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,1.574741 | 0.52135737,1.2529403 | 1,0.17704298"
+       is_visible="true"
+       id="path-effect4875-7-2"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect4883-1-6"
+       is_visible="true"
+       offset_points="0.011436805,2.9661269 | 0.60107486,2.7162978 | 1.6589731,1.1862694"
+       sort_points="true"
+       interpolator_type="CubicBezierFit"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="zerowidth" />
+    <mask
+       id="mask5099-3"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5101-3"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 956.43115,451.01031 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5108-9"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 955.88052,450.01814 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="use5110-0"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask5295"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="path5297"
+         style="display:inline;opacity:1;fill-rule:evenodd"
+         d="m 951.92177,470.50753 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5309"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 951.92177,470.50753 c 0,0 -0.48549,4.35612 2.56754,5.47755 1.98598,0.72949 7.64656,1.0514 9.52124,-1.00948 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807"
+         style="display:inline;opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         id="path5311"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <mask
+       id="mask5349"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5351"
+         style="display:inline;opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 951.92177,470.50753 c 0,0 -0.0795,3.20316 2.97353,4.32459 1.98598,0.72949 7.24057,2.20436 9.11525,0.14348 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807" />
+    </mask>
+    <mask
+       id="mask5492"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use5494"
+         style="display:inline;opacity:1;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 951.92177,470.50753 c 0,0 -0.0795,3.20316 2.97353,4.32459 1.98598,0.72949 7.24057,2.20436 9.11525,0.14348 m -12.08878,-4.46807 c 5.86796,-0.23882 10.36692,2.46399 12.08878,4.46807" />
+    </mask>
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0000001 | 0.38346148,1.5698914 | 1,0.27165773"
+       is_visible="true"
+       id="path-effect5279-3"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5257-6"
+       is_visible="true"
+       offset_points="0,2.0000001 | 0.5,2.0000001 | 0.99910777,1.1000641"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0000001 | 0.5,2.0000001 | 0.98332994,0.97461122"
+       is_visible="true"
+       id="path-effect5245-7"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5261-5"
+       is_visible="true"
+       offset_points="0,2.0000001 | 0.5,2.0000001 | 1,0.79170988"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0000004 | 0.38346148,1.5698916 | 1,0.27165777"
+       is_visible="true"
+       id="path-effect5279-3-1"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5257-6-2"
+       is_visible="true"
+       offset_points="0,2.0000004 | 0.5,2.0000004 | 0.99910777,1.1000642"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       end_linecap_type="round"
+       miter_limit="4"
+       linejoin_type="round"
+       start_linecap_type="round"
+       interpolator_beta="0.2"
+       interpolator_type="Linear"
+       sort_points="true"
+       offset_points="0,2.0000004 | 0.5,2.0000004 | 0.98332994,0.97461133"
+       is_visible="true"
+       id="path-effect5245-7-7"
+       effect="powerstroke" />
+    <inkscape:path-effect
+       scale_width="1"
+       lpeversion="0"
+       effect="powerstroke"
+       id="path-effect5261-5-0"
+       is_visible="true"
+       offset_points="0.0022030872,2.3396242 | 2.9455169,1.6095437 | 4,0.79170999"
+       sort_points="true"
+       interpolator_type="Linear"
+       interpolator_beta="0.2"
+       start_linecap_type="round"
+       linejoin_type="round"
+       miter_limit="4"
+       end_linecap_type="round" />
+    <mask
+       id="mask15443"
+       maskUnits="userSpaceOnUse">
+      <path
+         d="m 956.43116,451.01032 c 0,0 -1.08773,4.31061 1.9653,5.43204 1.98598,0.72949 8.50882,0.29776 10.12348,-0.96394 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         id="use15445"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="csccc" />
+    </mask>
+    <clipPath
+       id="clipPath16398"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use16400"
+         style="display:inline;opacity:1;fill:none;fill-rule:evenodd;stroke:#0e232e;stroke-width:1;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 956.43115,451.01029 c 0,0 -0.0793,2.74923 2.97378,3.87066 1.98598,0.72949 7.50034,1.85914 9.115,0.59744 m -12.08878,-4.46807 c 6.98381,-0.45872 9.81976,3.52465 12.08878,4.46807" />
+    </clipPath>
+    <mask
+       id="mask16564"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use16566"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 956.43115,451.01031 c 0,0 -0.72139,2.91735 2.33164,4.03878 1.98598,0.72949 6.33137,1.20573 7.94603,-0.056 m -10.27767,-3.98278 c 5.94308,-1.71912 8.55629,1.96925 10.27767,3.98278" />
+    </mask>
+    <mask
+       id="mask16572"
+       maskUnits="userSpaceOnUse">
+      <path
+         sodipodi:nodetypes="csccc"
+         inkscape:connector-curvature="0"
+         id="use16574"
+         style="display:inline;fill:#ffffff;fill-rule:evenodd;stroke:#000000"
+         d="m 951.92177,470.50753 c 0,0 -0.36408,3.18467 2.68895,4.3061 1.98598,0.72949 5.97406,0.93841 7.58872,-0.32319 m -10.27767,-3.98278 c 5.19336,-1.05828 7.53698,0.7411 10.27767,3.98278" />
+    </mask>
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(-80.134185,75.141725)"
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline">
+    <path
+       inkscape:connector-curvature="0"
+       id="path6536"
+       style="fill:#0e232e;fill-rule:evenodd;stroke:none;stroke-width:16px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 116.06235,106.46244 -5.37264,9.65648 5.37264,-1.592 5.3728,1.592 z m 4.9584,-18.278245 a 10.884014,8.4154339 0 0 0 10.884,8.41552 10.884014,8.4154339 0 0 0 10.88416,-8.41552 10.884014,8.4154339 0 0 0 -10.88416,-8.41536 10.884014,8.4154339 0 0 0 -10.884,8.41536 z m -9.09824,0 a 10.884014,8.4154339 0 0 1 -10.884,8.41552 10.884014,8.4154339 0 0 1 -10.884005,-8.41552 10.884014,8.4154339 0 0 1 10.884005,-8.41536 10.884014,8.4154339 0 0 1 10.884,8.41536 z M 96.353065,123.49396 v -12.31264 a 36.348499,31.830608 0 0 1 -16.21888,-26.500005 36.348499,31.830608 0 0 1 36.343845,-31.81248 36.348499,31.830608 0 0 1 36.34368,31.81248 36.348499,31.830608 0 0 1 -16.21872,26.468965 v 12.34368 z" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 209.00826,69.889795 -5.3728,-9.65648 5.3728,1.592 5.37264,-1.592 z m 4.9584,18.27824 a 10.884014,8.4154339 0 0 1 10.884,-8.41552 10.884014,8.4154339 0 0 1 10.884,8.41552 10.884014,8.4154339 0 0 1 -10.884,8.41536 10.884014,8.4154339 0 0 1 -10.884,-8.41536 z m -9.09823,0 a 10.884014,8.4154339 0 0 0 -10.88416,-8.41552 10.884014,8.4154339 0 0 0 -10.884,8.41552 10.884014,8.4154339 0 0 0 10.884,8.41536 10.884014,8.4154339 0 0 0 10.88416,-8.41536 z m -15.56945,-35.30976 v 12.31264 a 36.348499,31.830608 0 0 0 -16.21888,26.5 36.348499,31.830608 0 0 0 36.34384,31.812485 36.348499,31.830608 0 0 0 36.34368,-31.812485 36.348499,31.830608 0 0 0 -16.21871,-26.46896 v -12.34368 z"
+       style="fill:#0e232e;fill-rule:evenodd;stroke:none;stroke-width:16px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="path6526" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 209.00826,-58.110205 -5.3728,-9.65648 5.3728,1.592 5.37264,-1.592 z m 4.9584,18.27824 a 10.884014,8.4154339 0 0 1 10.884,-8.41552 10.884014,8.4154339 0 0 1 10.884,8.41552 10.884014,8.4154339 0 0 1 -10.884,8.41536 10.884014,8.4154339 0 0 1 -10.884,-8.41536 z m -9.09823,0 a 10.884014,8.4154339 0 0 0 -10.88416,-8.41552 10.884014,8.4154339 0 0 0 -10.884,8.41552 10.884014,8.4154339 0 0 0 10.884,8.41536 10.884014,8.4154339 0 0 0 10.88416,-8.41536 z m -15.56945,-35.30976 v 12.31264 a 36.348499,31.830608 0 0 0 -16.21888,26.5 36.348499,31.830608 0 0 0 36.34384,31.81248 36.348499,31.830608 0 0 0 36.34368,-31.81248 36.348499,31.830608 0 0 0 -16.21871,-26.46896 v -12.34368 z m -73.23664,53.60416 -5.37264,9.65648 5.37264,-1.592 5.3728,1.592 z m 4.9584,-18.27824 a 10.884014,8.4154339 0 0 0 10.884,8.41552 10.884014,8.4154339 0 0 0 10.88416,-8.41552 10.884014,8.4154339 0 0 0 -10.88416,-8.41536 10.884014,8.4154339 0 0 0 -10.884,8.41536 z m -9.09823,0 a 10.884014,8.4154339 0 0 1 -10.88401,8.41552 10.884014,8.4154339 0 0 1 -10.883995,-8.41552 10.884014,8.4154339 0 0 1 10.883995,-8.41536 10.884014,8.4154339 0 0 1 10.88401,8.41536 z m -15.569445,35.30976 v -12.31264 a 36.348499,31.830608 0 0 1 -16.21888,-26.5 36.348499,31.830608 0 0 1 36.343835,-31.81248 36.348499,31.830608 0 0 1 36.34368,31.81248 36.348499,31.830608 0 0 1 -16.21872,26.46896 v 12.34368 z"
+       style="fill:#0e232e;fill-rule:evenodd;stroke:none;stroke-width:16px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="path15144" />
+  </g>
+</svg>

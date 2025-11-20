@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0rc1 (09960d6, 2020-04-09)"
+   id="svg2287"
+   version="1.1"
+   viewBox="0 0 142.61041 136.50887"
+   height="136.50887mm"
+   width="142.61041mm">
+  <defs
+     id="defs2281" />
+  <sodipodi:namedview
+     showgrid="false"
+     inkscape:document-rotation="0"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="mm"
+     inkscape:cy="417.96951"
+     inkscape:cx="409.5"
+     inkscape:zoom="0.35"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base" />
+  <metadata
+     id="metadata2284">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(2.5135407,-37.578901)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <g
+       transform="matrix(0.26458333,0,0,0.26458333,3.0427092,39.944011)"
+       id="g4494"
+       style="display:inline">
+      <rect
+         ry="51.51778"
+         rx="51.51778"
+         x="-21"
+         y="-8.9390001"
+         width="539"
+         height="515.93903"
+         id="rect4468" />
+      <polygon
+         style="fill:#ffffff"
+         points="300.093,51.875 300.093,148.128 351.953,199.989 447.791,199.989 447.791,104.151 394.479,51.875 "
+         id="polygon4470" />
+      <polygon
+         style="fill:#ffffff"
+         points="201.075,51.875 201.075,148.128 149.214,199.989 53.376,199.989 53.376,104.151 106.688,51.875 "
+         id="polygon4472" />
+      <polygon
+         style="fill:#ffffff"
+         points="300.093,446.292 300.093,350.039 351.953,298.179 447.791,298.179 447.791,394.017 394.479,446.292 "
+         id="polygon4474" />
+      <polygon
+         style="fill:#ffffff"
+         points="201.075,446.292 201.075,350.039 149.214,298.179 53.376,298.179 53.376,394.017 106.688,446.292 "
+         id="polygon4476" />
+      <rect
+         style="fill:#ffffff"
+         x="364.81699"
+         y="213.959"
+         width="47.571999"
+         height="70.25"
+         id="rect4478" />
+      <rect
+         style="fill:#ffffff"
+         x="215.45599"
+         y="88.385002"
+         width="70.251999"
+         height="47.571999"
+         id="rect4480" />
+      <rect
+         style="fill:#ffffff"
+         x="215.45599"
+         y="362.207"
+         width="70.251999"
+         height="47.575001"
+         id="rect4482" />
+      <rect
+         style="fill:#ffffff"
+         x="88.777"
+         y="213.959"
+         width="47.571999"
+         height="70.25"
+         id="rect4484" />
+      <path
+         style="fill:#d76cff;fill-opacity:1"
+         inkscape:connector-curvature="0"
+         d="m 282.622,196.2 c -10.158,0 -23.703,6.521 -32.011,22.523 -8.304,-16.002 -21.853,-22.523 -32.008,-22.523 -13.613,0 -25.548,9.02 -27.586,25.797 -3.702,30.454 59.552,93.302 59.594,93.244 0.045,0.058 62.463,-62.79 59.597,-93.244 C 308.623,205.175 296.235,196.2 282.622,196.2 Z"
+         id="path4486" />
+    </g>
+  </g>
+</svg>
